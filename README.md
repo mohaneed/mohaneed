@@ -45,6 +45,28 @@ and translations that large PHP platforms are made of.
 
 ---
 
+### What I'm Best At
+
+**Turning repeated screens into a system.**
+
+Admin panels grow the same way everywhere: one list page, then thirty of them — each with its own
+hand-rolled table, its own filters, its own confirmation dialog, all subtly different and all
+maintained separately. I take that sprawl apart and rebuild it as architecture.
+
+- **Component-based refactors** — apps lists, platform management, audit logs, update policies and
+  release rules, each moved off bespoke markup onto modular JS components
+- **A shared admin kernel** — global modal and confirmation utilities, a progress overlay, a
+  mutation runner, toggle-status and sort actions, so building a new screen is composition instead
+  of copy-paste
+- **State that survives a refresh** — filter and sort state persisted into URL parameters and read
+  back into the controls, so a filtered view becomes a link you can send to someone
+- **Migrations with a paper trail** — a parity document mapping every legacy kernel behaviour onto
+  its replacement, so nothing quietly disappears in a rewrite
+- **Then extracted** — all of it packaged as a library, so the next project starts where the last
+  one finished instead of starting over
+
+---
+
 ### Libraries I Wrote
 
 | Library | What it does |
