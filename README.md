@@ -1,22 +1,24 @@
 <h1 align="center">Mohaned Saeed Samy</h1>
 
 <p align="center">
-  <b>Backend Engineer · PHP Library Architect</b><br>
-  Building the <a href="https://github.com/Maatify">Maatify</a> ecosystem — framework-agnostic, production-grade PHP packages.
+  <b>Frontend Engineer</b><br>
+  I build the interface layer of server-rendered platforms — Twig, Tailwind, and zero-dependency JavaScript.<br>
+  Bilingual by default: every screen ships Arabic RTL and English LTR.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.2+">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Twig-1A1A1A?style=flat-square&logo=twig&logoColor=white" alt="Twig">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" alt="Sass">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress">
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohaned-saeed-samy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://packagist.org/packages/maatify/"><img src="https://img.shields.io/badge/Packagist-F28D1A?style=flat-square&logo=packagist&logoColor=white" alt="Packagist"></a>
+  <a href="https://www.npmjs.com/package/maatify-image-upright"><img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm"></a>
   <a href="https://github.com/Maatify"><img src="https://img.shields.io/badge/Maatify-181717?style=flat-square&logo=github&logoColor=white" alt="Maatify"></a>
 </p>
 
@@ -24,67 +26,59 @@
 
 ### About
 
-Backend engineer at **MAATIFY LTD** (Giza, Egypt). I design and maintain a modular ecosystem of
-framework-agnostic PHP 8.2+ libraries — identity, security, persistence, delivery, and commerce —
-each shipped as a standalone Composer package with strict contracts and no framework lock-in.
+Frontend engineer at **MAATIFY LTD** (Giza, Egypt). I own the presentation layer of large
+PHP/Twig platforms — templates, component libraries, design systems, assets and translations —
+and I ship the JavaScript that makes them work in the browser.
 
-- 🏗️ **Architecture first** — explicit ownership, typed DTOs, PSR compliance, zero runtime magic
-- 🔐 **Security & identity** — multi-tenant IAM, OTP lifecycles, rate limiting, brute-force protection
-- 🗄️ **Data layer** — PDO/MySQL, Redis, MongoDB behind unified adapter contracts
-- 🌍 **Multi-tenant & bilingual** — database-driven i18n, scoped slugs, localized catalogs
-- ⚡ Also shipping Next.js / TypeScript storefronts and WooCommerce production builds
+- 🎨 **UI from design to production** — hero sections, galleries, modals, filters, data tables
+- 🌍 **RTL/LTR as a first-class concern** — mirrored layouts, directional icons, database-driven translation keys
+- 📦 **Zero-dependency libraries** — I'd rather write 4KB than pull in 400KB
+- ♿ **Accessibility and image performance** — semantic markup, lazy loading, correct formats
+- 📱 **Responsive down to the admin panel** — including dashboards nobody else made work on a phone
 
 ---
 
-### Featured Work
+### Libraries I Wrote
 
-**Identity, Security & Reliability**
-
-| Package | What it does |
+| Library | What it does |
 |---|---|
-| [`IAM-CORE`](https://github.com/Maatify/IAM-CORE) | Kernel-grade multi-tenant Identity & Access Management for PHP 8.2+ |
-| [`php-rate-limiter`](https://github.com/Maatify/php-rate-limiter) | Multi-signal abuse protection — weighted windows, Redis state, circuit breaker |
-| [`DeviceOTP`](https://github.com/Maatify/DeviceOTP) | OTP lifecycle per recipient role and device, with retry and expiry policies |
-| [`crypto`](https://github.com/Maatify/crypto) | Password hashing, reversible encryption, HKDF derivation, key rotation |
-| [`security-guard`](https://github.com/Maatify/security-guard) | Adaptive brute-force detection and distributed IP blocking |
+| [**maatify-image-upright**](https://github.com/Maatify-ltd/js-image-upRight) · [npm](https://www.npmjs.com/package/maatify-image-upright) | Client-side image uploads done properly: fixes EXIF orientation, converts HEIC/HEIF to JPEG, previews exactly what gets uploaded, reports progress. Zero dependencies, TypeScript types, tested against real browsers with EXIF-rotated and HEIC fixtures. |
+| [**@maatify/admin-crud**](https://github.com/Maatify-ltd/js-admin-crud) | The admin panel layer I kept rewriting, extracted once: data table, filters, pagination, modals, row actions, API client. ESM, tree-shakeable, no framework required. |
 
-**Infrastructure & Data**
+---
 
-| Package | What it does |
-|---|---|
-| [`php-persistence`](https://github.com/Maatify-ltd/php-persistence) | PDO transactions, savepoints, pagination, scoped ordering |
-| [`data-adapters`](https://github.com/Maatify/data-adapters) | DI-first adapters wrapping real database and cache drivers |
-| [`Logger`](https://github.com/Maatify/Logger) | PSR-3 logger with automatic secret redaction and safe rotation |
-| [`event-logging`](https://github.com/Maatify/event-logging) | Typed event recorders with isolated logging domains |
-| [`exceptions`](https://github.com/Maatify/exceptions) | Policy-driven, escalation-aware exception handling |
+### What I Build
 
-**Delivery, Content & Commerce**
+**Athar platform — storefront & admin** · *~1,000 commits*
+The entire customer-facing UI and the admin interface of a bilingual commerce platform built on
+PHP/Twig. Product galleries with touch-swipe, audio preview modals, payment flow states, media
+album filtering, unified mobile navigation, incident timelines, and the translation key catalogue
+behind all of it.
 
-| Package | What it does |
-|---|---|
-| [`email-delivery`](https://github.com/Maatify/email-delivery) | Async transactional email — queue, Twig templates, SMTP |
-| [`php-i18n`](https://github.com/Maatify-ltd/php-i18n) | Database-driven internationalization with governance and exact scopes |
-| [`php-seo`](https://github.com/Maatify/php-seo) | Metadata, JSON-LD, sitemaps, hreflang, redirects, admin tooling |
-| [`php-product`](https://github.com/Maatify-ltd/php-product) | Catalogs, variants, options, localized content, image assignments |
-| [`php-category`](https://github.com/Maatify-ltd/php-category) | Hierarchical categories, custom fields, media roles |
+**Web AR application**
+Frontend for a browser-based augmented reality product viewer — camera handling, onboarding flow,
+renderer lifecycle and the error states that tell a customer what actually went wrong instead of
+showing a dead screen. Built with Vite and Vitest.
 
-**Frontend**
+**ep4n 2027**
+Building a platform frontend from the ground up: Twig environment and i18n plumbing, locale
+resolution, shared layout and site chrome, a component library, a page renderer — then every page
+rebuilt from the canonical design.
 
-| Project | What it does |
-|---|---|
-| [`js-image-upRight`](https://github.com/Maatify-ltd/js-image-upRight) | Image upload and orientation handling for admin interfaces |
-| [`js-admin-crud`](https://github.com/Maatify-ltd/js-admin-crud) | Dependency-light CRUD layer for admin panels |
+**[Düsita Store](https://www.dusitas.com)** · *WordPress + WooCommerce*
+Production storefront, plus an admin dashboard rebuilt screen by screen to actually work on a phone.
 
 ---
 
 ### Tech
 
 ```text
-Backend     PHP 8.2+ · Slim · Composer packages · PSR-3/4/7/11 · Twig
-Data        MySQL · MariaDB · Redis · MongoDB · PDO
-Frontend    TypeScript · Next.js · JavaScript · Tailwind CSS · SCSS
-Platform    WordPress · WooCommerce · Docker · GitHub Actions
-Practices   Framework-agnostic design · DI-first · PER-CS 3.1 · typed domain APIs
+Languages    JavaScript · TypeScript · HTML · CSS
+Templating   Twig · Blade-style layouts · component libraries
+Styling      Tailwind CSS · SCSS · responsive · RTL/LTR mirroring
+Tooling      Vite · Vitest · real-browser E2E · npm packaging · GitHub Actions
+Platforms    PHP/Twig applications · WordPress · WooCommerce
+Focus        i18n & localization · accessibility · image & asset performance
 ```
 
 ---
