@@ -2,16 +2,23 @@
 
 <p align="center">
   <b>Frontend Engineer</b><br>
-  I build the interface layer of server-rendered platforms — Twig, Tailwind, and zero-dependency JavaScript.<br>
+  React, Vue and Next.js on the client — Twig and Tailwind on the server.<br>
   Bilingual by default: every screen ships Arabic RTL and English LTR.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Twig-1A1A1A?style=flat-square&logo=twig&logoColor=white" alt="Twig">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" alt="Sass">
+  <img src="https://img.shields.io/badge/Twig-1A1A1A?style=flat-square&logo=twig&logoColor=white" alt="Twig">
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
   <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress">
 </p>
@@ -26,9 +33,9 @@
 
 ### About
 
-Frontend engineer at **MAATIFY LTD** (Giza, Egypt). I own the presentation layer of large
-PHP/Twig platforms — templates, component libraries, design systems, assets and translations —
-and I ship the JavaScript that makes them work in the browser.
+Frontend engineer at **MAATIFY LTD** (Giza, Egypt). I build interfaces on both sides of the
+rendering line — React, Vue and Next.js applications, and the Twig component libraries, assets
+and translations that large PHP platforms are made of.
 
 - 🎨 **UI from design to production** — hero sections, galleries, modals, filters, data tables
 - 🌍 **RTL/LTR as a first-class concern** — mirrored layouts, directional icons, database-driven translation keys
@@ -49,32 +56,33 @@ and I ship the JavaScript that makes them work in the browser.
 
 ### What I Build
 
-**Athar platform — storefront & admin** · *~1,000 commits*
-The entire customer-facing UI and the admin interface of a bilingual commerce platform built on
-PHP/Twig. Product galleries with touch-swipe, audio preview modals, payment flow states, media
-album filtering, unified mobile navigation, incident timelines, and the translation key catalogue
-behind all of it.
+**Bilingual commerce storefronts.** Customer-facing UI for Arabic/English platforms — product
+galleries with touch-swipe navigation, audio preview modals, payment flow states, media filtering,
+and the translation key catalogue behind every string on the page.
 
-**Web AR application**
-Frontend for a browser-based augmented reality product viewer — camera handling, onboarding flow,
-renderer lifecycle and the error states that tell a customer what actually went wrong instead of
-showing a dead screen. Built with Vite and Vitest.
+**Admin dashboards people can actually use.** Data tables with URL-synced filters, incident
+timelines, permission-aware actions, multi-step auth screens — rebuilt screen by screen until they
+work on a phone, not just on a 27-inch monitor.
 
-**ep4n 2027**
-Building a platform frontend from the ground up: Twig environment and i18n plumbing, locale
-resolution, shared layout and site chrome, a component library, a page renderer — then every page
+**Browser-based augmented reality.** Frontend for AR product viewers: camera handling, onboarding,
+renderer lifecycle, and error states that tell a customer what actually went wrong instead of
+showing a dead screen.
+
+**Frontend foundations from scratch.** Templating environments and i18n plumbing, locale
+resolution, shared layouts and site chrome, component libraries, page renderers — then every page
 rebuilt from the canonical design.
 
-**[Düsita Store](https://www.dusitas.com)** · *WordPress + WooCommerce*
-Production storefront, plus an admin dashboard rebuilt screen by screen to actually work on a phone.
+**Production WordPress & WooCommerce.** Live storefronts, custom themes, and admin interfaces
+reworked for real-world devices.
 
 ---
 
 ### Tech
 
 ```text
+Frameworks   React · Vue · Next.js · Node.js / Express
 Languages    JavaScript · TypeScript · HTML · CSS
-Templating   Twig · Blade-style layouts · component libraries
+Templating   Twig · component libraries · design systems
 Styling      Tailwind CSS · SCSS · responsive · RTL/LTR mirroring
 Tooling      Vite · Vitest · real-browser E2E · npm packaging · GitHub Actions
 Platforms    PHP/Twig applications · WordPress · WooCommerce
